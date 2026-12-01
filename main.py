@@ -9,7 +9,8 @@ import os
 
 ENTRY = (
     "Your iceberg called — it wants an upgrade. This cube is hand-chipped, "
-    "slow-melting, and pairs beautifully with looking down on the neighbours."
+    "slow-melting, single-origin vintage glacier, and your floe became the "
+    "neighbourhood's only five-star bar. Dress code: tuxedo."
 )
 
 
